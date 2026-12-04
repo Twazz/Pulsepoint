@@ -139,12 +139,3 @@ This project is currently under active development.
 
 Feedback, suggestions, and issue reports are welcome.
 
----
-
-## License
-
-Copyright © PulsePoint.
-
-All rights reserved.
-
-This repository is provided for viewing and evaluation purposes only. No permission is granted to copy, redistribute, modify, sublicense, or commercially use any portion of this software without written authorization.
